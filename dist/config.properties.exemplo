@@ -1,0 +1,3 @@
+# Copie este arquivo para config.properties e coloque sua chave da TMDB
+# (https://www.themoviedb.org/settings/api)
+tmdb.api.key=COLOQUE_SUA_CHAVE_AQUI
