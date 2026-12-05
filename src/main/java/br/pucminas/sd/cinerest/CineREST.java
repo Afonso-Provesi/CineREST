@@ -42,10 +42,7 @@ public final class CineREST {
         String chave = Config.lerChave();
         if (chave == null) {
             chave = JOptionPane.showInputDialog(null,
-                    "Cole aqui a sua chave da API da TMDB (API Key v3 ou Read Access Token v4).\n"
-                    + "Obtenha em: https://www.themoviedb.org/settings/api\n\n"
-                    + "A chave será salva no arquivo config.properties.",
-                    "CineREST — chave da API", JOptionPane.QUESTION_MESSAGE);
+                    "4c4553ccda9a1866b98505e472751e0b", JOptionPane.QUESTION_MESSAGE);
             if (chave == null || chave.isBlank()) {
                 JOptionPane.showMessageDialog(null, "Sem a chave da API não é possível acessar a TMDB.");
                 System.exit(0);
