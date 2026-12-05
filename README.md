@@ -81,7 +81,7 @@ Se a chave estiver errada, a API responde **HTTP 401** e o programa mostra a men
 ## Equipe
 
 - Afonso Provesi Neto
-- _(nome do integrante 2)_
-- _(nome do integrante 3)_
+- João Victor Machado Dorta Silva
+  
 # CineREST
 # CineREST
